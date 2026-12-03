@@ -1,0 +1,44 @@
+{
+  "title": "Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework",
+  "upload_type": "dataset",
+  "description": "<p>MATLAB code and data supporting the preprint \"Complex-valued data partitioning for experimental modal analysis with the Loewner Framework\" (arXiv:2612.02349). The Numerical folder reproduces the numerical case study of the preprint, a six-degree-of-freedom mass-spring-damper chain. Its frequency and impulse response functions, under four excitations and five noise conditions from noise-free to 10 dB SNR, are identified with N4SID, DMD, pLSCF, RFP, the standard improved Loewner Framework (iLF) and the complex-valued iLF (C-iLF). The script main.m loads the stored data or simulates them again, builds the stabilisation diagrams, tracks the modes through the noise levels, draws Figures 3-20 of the preprint and checks every result against the published values. The Experimental folder holds the natural frequencies, damping ratios and mode shapes identified by the six methods from the impulse and random records of the Los Alamos National Laboratory eight-degree-of-freedom system. These records are third-party data and are not included. README.md and README.pdf describe every file, the settings of main.m and the requirements.</p>",
+  "creators": [
+    {
+      "name": "Dessena, Gabriele",
+      "affiliation": "Universidad Carlos III de Madrid",
+      "orcid": "0000-0001-7394-9303"
+    }
+  ],
+  "access_right": "open",
+  "license": "gpl-3.0-only",
+  "language": "eng",
+  "keywords": [
+    "Loewner Framework",
+    "modal analysis",
+    "system identification",
+    "tangential interpolation",
+    "experimental modal analysis",
+    "complex-valued data partitioning"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2612.02349",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24756623",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1006/mssp.2000.1351",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Department of Aerospace Engineering, Universidad Carlos III de Madrid (ROR https://ror.org/03ths8210). Funding: grant JDC2024-055593-I funded by MICIU/AEI/10.13039/501100011033 and by ESF+; project PID2024-162024OB-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU."
+}

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below, together with the preprint listed under references."
+title: "Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework"
+type: dataset
+authors:
+  - family-names: Dessena
+    given-names: Gabriele
+    orcid: "https://orcid.org/0000-0001-7394-9303"
+    affiliation: "Universidad Carlos III de Madrid"
+license: GPL-3.0-only
+keywords:
+  - Loewner Framework
+  - modal analysis
+  - system identification
+  - tangential interpolation
+  - experimental modal analysis
+  - complex-valued data partitioning
+references:
+  - type: article
+    title: "Complex-valued data partitioning for experimental modal analysis with the Loewner Framework"
+    authors:
+      - family-names: Dessena
+        given-names: Gabriele
+        orcid: "https://orcid.org/0000-0001-7394-9303"
+      - family-names: Civera
+        given-names: Marco
+      - family-names: Marcos
+        given-names: Andrés
+    year: 2026
+    doi: 10.48550/arXiv.2612.02349
+    notes: "Preprint, arXiv:2612.02349"
+  - type: software
+    title: "A tutorial for the complex-valued partitioning version of the improved Loewner Framework for modal analysis"
+    authors:
+      - family-names: Dessena
+        given-names: Gabriele
+        orcid: "https://orcid.org/0000-0001-7394-9303"
+    year: 2026
+    doi: 10.5281/zenodo.24756623

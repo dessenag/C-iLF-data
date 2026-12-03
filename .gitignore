@@ -1,0 +1,8 @@
+# MATLAB autosave and editor files
+*.asv
+*.autosave
+*.m~
+
+# Written by Numerical/main.m when it runs
+Numerical/Output/
+Numerical/Figures/
