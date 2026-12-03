@@ -92,7 +92,8 @@
 %         Framework," arXiv:2612.02349, 2026. Preprint.
 %     [2] G. Dessena, "A tutorial for the complex-valued partitioning
 %         version of the improved Loewner Framework for modal analysis,"
-%         Software, Universidad Carlos III de Madrid, 2026.
+%         Software, Universidad Carlos III de Madrid, 2026,
+%         doi: 10.5281/zenodo.24756623.
 % =========================================================================
 
 close all; clear; clc;

@@ -1,6 +1,6 @@
 # Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24777748.svg)](https://doi.org/10.5281/zenodo.24777748)
 
 **Author:** Gabriele Dessena <a href="https://orcid.org/0000-0001-7394-9303"><img src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg" alt="ORCID iD" width="16" height="16"></a> [0000-0001-7394-9303](https://orcid.org/0000-0001-7394-9303)
 
@@ -79,7 +79,7 @@ This repository is released under the Creative Commons Attribution 4.0 Internati
 
 ## Repository citation
 
-G. Dessena, Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework. (2026). Department of Aerospace Engineering, Universidad Carlos III de Madrid. doi: to be assigned.
+G. Dessena, Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework. (2026). Department of Aerospace Engineering, Universidad Carlos III de Madrid. doi: [10.5281/zenodo.24777748](https://doi.org/10.5281/zenodo.24777748).
 
 ## Acknowledgements
 
@@ -88,6 +88,6 @@ The author would like to thank the Los Alamos National Laboratory and the author
 ## References
 
 1. G. Dessena, M. Civera, and A. Marcos, "Complex-valued data partitioning for experimental modal analysis with the Loewner Framework," arXiv:2612.02349, 2026. Preprint. doi: [10.48550/arXiv.2612.02349](https://doi.org/10.48550/arXiv.2612.02349).
-2. G. Dessena, "Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework," Universidad Carlos III de Madrid, 2026. doi: to be assigned.
+2. G. Dessena, "Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework," Universidad Carlos III de Madrid, 2026. doi: [10.5281/zenodo.24777748](https://doi.org/10.5281/zenodo.24777748).
 3. G. Dessena, "A tutorial for the complex-valued partitioning version of the improved Loewner Framework for modal analysis," Universidad Carlos III de Madrid, 2026. doi: [10.5281/zenodo.24756623](https://doi.org/10.5281/zenodo.24756623).
 4. F. M. Hemez and S. W. Doebling, "Review and assessment of model updating for non-linear, transient dynamics," Mechanical Systems and Signal Processing, vol. 15, no. 1, pp. 45-74, 2001. doi: [10.1006/mssp.2000.1351](https://doi.org/10.1006/mssp.2000.1351).

@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use these data or this code, please cite them as below, together with the preprint listed under references."
 title: "Data supporting: Complex-valued data partitioning for experimental modal analysis with the Loewner Framework"
 type: dataset
+doi: 10.5281/zenodo.24777748
 authors:
   - family-names: Dessena
     given-names: Gabriele
