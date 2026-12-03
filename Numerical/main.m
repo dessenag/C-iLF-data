@@ -12,12 +12,15 @@
 %   (Figures 9-20) and Tables 1-2. At the end the noise-free selection and
 %   the noise maps are checked against the published values
 %   (data/published_*.mat). The standard and complex-valued iLF are those
-%   of the tutorial software [2].
+%   of the tutorial software [2], which get_cilf.m fetches from Zenodo.
 %
 %   USAGE
 %   -----
-%   Run main.m from this folder; no other configuration is needed. The
-%   settings in the Settings section are:
+%   Run main.m from this folder. Unless [2] is already on the MATLAB
+%   path, get_cilf.m downloads its iLF.m and stabilisation_diagram.m
+%   from Zenodo into C-iLF/ on the first run, which needs an internet
+%   connection; no other configuration is needed. The settings in the
+%   Settings section are:
 %   DATA       'stored'   FRFs and IRFs used in the paper
 %                         (data/benchmark_data.mat); the results then match
 %                         the paper exactly.
@@ -54,24 +57,30 @@
 %             FIG
 %   Output/StabilisationDiagrams/  the diagrams with the selected poles
 %             (SELECTION = 'review' or 'manual')
-%   Command Window: Tables 1-2, the check against the paper and the run
-%             time.
+%   C-iLF/    iLF.m, stabilisation_diagram.m, LICENSE and SOURCE.txt of
+%             [2], written by get_cilf.m on the first run; delete the
+%             folder to fetch the latest release again
+%   Command Window: the source of C-iLF, Tables 1-2, the check against the
+%             paper and the run time.
 %
 %   DEPENDENCIES: modal_simulate_data.m (DATA = 'simulate'),
 %                 modal_identification.m, modal_stabilization.m,
 %                 modal_noise_tracking.m, plot_stabilised_modeshapes_all.m,
 %                 plot_stabilised_comparison_all.m, plot_loewner_magnitude.m,
 %                 plot_noise_heatmaps.m, modal_timing.m, print_tables.m,
-%                 check_against_paper.m, and the lib/ routines they call;
+%                 check_against_paper.m, the lib/ routines they call, and
+%                 get_cilf.m, which fetches iLF.m and
+%                 stabilisation_diagram.m of [2] into C-iLF/;
 %                 data files data/benchmark_data.mat,
 %                 data/published_selection.mat and
 %                 data/published_noise_tracking.mat.
 %                 MATLAB R2021b or later (developed on R2025b).
+%                 Internet access on the first run (get_cilf.m).
 %                 DATA = 'stored' needs no toolbox; DATA = 'simulate' needs
 %                 the Control System, Signal Processing and Statistics and
 %                 Machine Learning Toolboxes.
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid
@@ -105,6 +114,7 @@ cfg.figDir  = fullfile(cfg.numDir, 'Figures');
 cfg.auxDir  = fullfile(cfg.numDir, 'Figures', 'matlab');
 cfg.resDir  = fullfile(cfg.outDir, 'StabilisationDiagrams');
 addpath(cfg.numDir); addpath(fullfile(cfg.numDir, 'lib'));
+get_cilf(cfg.numDir);
 for d = {cfg.outDir, cfg.figDir, cfg.auxDir}
     if ~isfolder(d{1}), mkdir(d{1}); end
 end

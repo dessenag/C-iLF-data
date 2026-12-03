@@ -34,9 +34,10 @@ function timing = modal_timing(data, meta, nReps)
 %            Window; no file is written (main.m saves timing_results.mat).
 %
 %   DEPENDENCIES: lib/n4sid_fr.m, lib/DMD_id.m, hankel_embed.m,
-%                 lib/pLSCF_id.m, lib/RFP_id.m, lib/iLF.m; no toolbox
+%                 lib/pLSCF_id.m, lib/RFP_id.m, C-iLF/iLF.m (fetched by
+%                 get_cilf.m); no toolbox
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid

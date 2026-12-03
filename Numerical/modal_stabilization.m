@@ -38,7 +38,7 @@ function stability = modal_stabilization(data, results, meta, stabParams, select
 %                data/published_selection.mat), fields .dfr and .dz
 %                (relative changes), .dMAC (MAC threshold, -), .d_min and
 %                .d_max (damping-ratio bounds), .epsilon (Hz), .NumMAC
-%                (number of orders); see lib/stabilisation_diagram.m
+%                (number of orders); see C-iLF/stabilisation_diagram.m
 %   selection  : char, 'review', 'manual' or 'stored' (case-insensitive)
 %       'review' - the diagram and the Mode Selection Panel open with the
 %                  poles selected in the paper already picked (green
@@ -66,12 +66,13 @@ function stability = modal_stabilization(data, results, meta, stabParams, select
 %       .selectedModes - selected poles: .id = [f_n (Hz); zeta (-); mode
 %                        shape] one column per pole, .order
 %   With 'review' or 'manual', each diagram is written to resDir as
-%   <Signal>_<method> by lib/stabilisation_diagram.m (FIG, PNG, TIFF and
+%   <Signal>_<method> by C-iLF/stabilisation_diagram.m (FIG, PNG, TIFF and
 %   PDF). Progress is printed to the Command Window.
 %
-%   DEPENDENCIES: lib/stabilisation_diagram.m; no toolbox
+%   DEPENDENCIES: C-iLF/stabilisation_diagram.m (fetched by get_cilf.m);
+%                 no toolbox
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid

@@ -58,9 +58,9 @@ function trackResult = track_modes_vs_baseline(sysIDReduced, fn_true, zeta_true,
 %                       100 (zeta_est - zeta_true)/zeta_true, %
 %       All fields except .found are NaN when the mode is not found.
 %
-%   DEPENDENCIES: none (its input comes from lib/stabilisation_diagram.m)
+%   DEPENDENCIES: none (its input comes from C-iLF/stabilisation_diagram.m)
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid

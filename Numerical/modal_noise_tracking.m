@@ -57,9 +57,9 @@ function [tracked, baselineUsed] = modal_noise_tracking(results, stability, base
 %                  .id = [f (Hz); zeta (-); phi (6 rows)] and .order
 %
 %   DEPENDENCIES: track_modes_vs_baseline.m; stabilisation_diagram.m
-%                 (lib/); no toolbox
+%                 (C-iLF/, fetched by get_cilf.m); no toolbox
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid

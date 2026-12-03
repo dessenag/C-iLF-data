@@ -73,7 +73,7 @@ function plot_stabilised_comparison_all(D)
 %                 MATLAB R2020a or later (exportgraphics, yline, savefig);
 %                 no toolbox
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid

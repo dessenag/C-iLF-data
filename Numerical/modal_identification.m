@@ -51,9 +51,10 @@ function results = modal_identification(data, meta)
 %             zeta (-); mode shape (n rows)], one column per pole
 %
 %   DEPENDENCIES: hankel_embed.m; n4sid_fr.m, DMD_id.m, pLSCF_id.m,
-%                 RFP_id.m, iLF.m (lib/); no toolbox
+%                 RFP_id.m (lib/); iLF.m (C-iLF/, fetched by get_cilf.m);
+%                 no toolbox
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid

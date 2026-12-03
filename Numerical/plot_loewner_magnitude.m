@@ -8,7 +8,7 @@ function plot_loewner_magnitude(D, data, meta)
 %   (complex) and ODD&EVEN (real) partitions, with the same random
 %   tangential directions, and their entry-wise difference (real matrix
 %   reduced to the Frobenius norms of its 2 x 2 blocks). The construction
-%   is that of lib/iLF.m, reproduced here (iLF.m is not called). The
+%   is that of iLF.m of C-iLF, reproduced here (iLF.m is not called). The
 %   singular-value decay and the agreement statistics quoted in the paper
 %   are printed to the console. Called by main.m (step 5). The random
 %   generator is seeded locally and its previous state is restored.
@@ -37,7 +37,7 @@ function plot_loewner_magnitude(D, data, meta)
 %
 %   DEPENDENCIES: none (base MATLAB)
 %
-%   LICENCE: GNU General Public License v3.0 (GPL 3.0) (see LICENSE)
+%   LICENCE: Creative Commons Attribution 4.0 International (CC BY 4.0) (see LICENSE at the repository root)
 %
 %   AUTHOR(S): G. Dessena
 %              Department of Aerospace Engineering, Universidad Carlos III de Madrid
